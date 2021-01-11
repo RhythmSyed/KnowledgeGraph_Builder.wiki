@@ -2,3 +2,15 @@
 
 ## Named Entity Recognition
 [NER_Evaluation.ipynb](https://github.com/RhythmSyed/KnowledgeGraph_Builder/blob/main/notebooks/NER_Evaluation.ipynb)
+
+## Coreference Resolution
+[NER_Evaluation.ipynb](https://github.com/RhythmSyed/KnowledgeGraph_Builder/blob/main/notebooks/NER_Evaluation.ipynb)
+
+## Relation Extraction
+[NER_Evaluation.ipynb](https://github.com/RhythmSyed/KnowledgeGraph_Builder/blob/main/notebooks/NER_Evaluation.ipynb)
+
+## Entity-Linking
+[NER_Evaluation.ipynb](https://github.com/RhythmSyed/KnowledgeGraph_Builder/blob/main/notebooks/NER_Evaluation.ipynb)
+
+## Application
+Knowledge Base Expansion
