@@ -1,1 +1,1 @@
-Welcome to the KnowledgeGraph_Builder wiki!
+This wiki provides a more detailed breakdown on the **KnowledgeGraph_Builder** project. 
